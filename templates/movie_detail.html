@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>{{ movie.title }}</h1>
+
+<p>{{ movie.description }}</p>
+
+<a href="{% url 'movie_list' %}">
+    Back to Movie List
+</a>
+
+{% endblock %}

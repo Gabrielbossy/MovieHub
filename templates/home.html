@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Welcome to Movie Hub</h1>
+
+<p>
+    Movie Hub is a simple website that showcases popular movies and their descriptions.
+</p>
+
+<p>
+    Click below to view the movie collection.
+</p>
+
+<a href="{% url 'movie_list' %}">
+    View Movies
+</a>
+
+{% endblock %}
